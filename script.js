@@ -1,7 +1,5 @@
-const WHATSAPP_MESSAGE = 'Olá! Gostaria de fazer um orçamento para restaurar os faróis.';
-// Opcional: preencha somente com DDI + DDD + número, sem espaços ou símbolos, para abrir diretamente a conversa da empresa.
-// Exemplo: const WHATSAPP_NUMBER = '5541999999999';
-const WHATSAPP_NUMBER = '';
+const WHATSAPP_MESSAGE = 'Olá! Gostaria de um orçamento para restauração de faróis.';
+const WHATSAPP_NUMBER = '5541985342434';
 
 const whatsappUrl = () => {
   const number = WHATSAPP_NUMBER.replace(/\D/g, '');
